@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7817B5D4-C1DC-13F7-D01E-56A566A9F716}|JwtAuthCleanArchitectureDemo.Infrastructure\\JwtAuthCleanArchitectureDemo.Infrastructure.csproj|d:\\my projects\\demos\\jwtauthcleanarchitecturedemo\\jwtauthcleanarchitecturedemo.infrastructure\\security\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7817B5D4-C1DC-13F7-D01E-56A566A9F716}|JwtAuthCleanArchitectureDemo.Infrastructure\\JwtAuthCleanArchitectureDemo.Infrastructure.csproj|solutionrelative:jwtauthcleanarchitecturedemo.infrastructure\\security\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7817B5D4-C1DC-13F7-D01E-56A566A9F716}|JwtAuthCleanArchitectureDemo.Infrastructure\\JwtAuthCleanArchitectureDemo.Infrastructure.csproj|d:\\my projects\\demos\\jwtauthcleanarchitecturedemo\\jwtauthcleanarchitecturedemo.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7817B5D4-C1DC-13F7-D01E-56A566A9F716}|JwtAuthCleanArchitectureDemo.Infrastructure\\JwtAuthCleanArchitectureDemo.Infrastructure.csproj|solutionrelative:jwtauthcleanarchitecturedemo.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|JwtAuthCleanArchitectureDemo.WebApi\\JwtAuthCleanArchitectureDemo.WebApi.csproj|d:\\my projects\\demos\\jwtauthcleanarchitecturedemo\\jwtauthcleanarchitecturedemo.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|JwtAuthCleanArchitectureDemo.WebApi\\JwtAuthCleanArchitectureDemo.WebApi.csproj|solutionrelative:jwtauthcleanarchitecturedemo.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7817B5D4-C1DC-13F7-D01E-56A566A9F716}|JwtAuthCleanArchitectureDemo.Infrastructure\\JwtAuthCleanArchitectureDemo.Infrastructure.csproj|d:\\my projects\\demos\\jwtauthcleanarchitecturedemo\\jwtauthcleanarchitecturedemo.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7817B5D4-C1DC-13F7-D01E-56A566A9F716}|JwtAuthCleanArchitectureDemo.Infrastructure\\JwtAuthCleanArchitectureDemo.Infrastructure.csproj|solutionrelative:jwtauthcleanarchitecturedemo.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7817B5D4-C1DC-13F7-D01E-56A566A9F716}|JwtAuthCleanArchitectureDemo.Infrastructure\\JwtAuthCleanArchitectureDemo.Infrastructure.csproj|d:\\my projects\\demos\\jwtauthcleanarchitecturedemo\\jwtauthcleanarchitecturedemo.infrastructure\\security\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7817B5D4-C1DC-13F7-D01E-56A566A9F716}|JwtAuthCleanArchitectureDemo.Infrastructure\\JwtAuthCleanArchitectureDemo.Infrastructure.csproj|solutionrelative:jwtauthcleanarchitecturedemo.infrastructure\\security\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DDA8B0-99B7-1419-480E-B5D1D240E4E4}|JwtAuthCleanArchitectureDemo.Application\\JwtAuthCleanArchitectureDemo.Application.csproj|d:\\my projects\\demos\\jwtauthcleanarchitecturedemo\\jwtauthcleanarchitecturedemo.application\\security\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DDA8B0-99B7-1419-480E-B5D1D240E4E4}|JwtAuthCleanArchitectureDemo.Application\\JwtAuthCleanArchitectureDemo.Application.csproj|solutionrelative:jwtauthcleanarchitecturedemo.application\\security\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DDA8B0-99B7-1419-480E-B5D1D240E4E4}|JwtAuthCleanArchitectureDemo.Application\\JwtAuthCleanArchitectureDemo.Application.csproj|d:\\my projects\\demos\\jwtauthcleanarchitecturedemo\\jwtauthcleanarchitecturedemo.application\\users\\authenticateuser\\authenticateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DDA8B0-99B7-1419-480E-B5D1D240E4E4}|JwtAuthCleanArchitectureDemo.Application\\JwtAuthCleanArchitectureDemo.Application.csproj|solutionrelative:jwtauthcleanarchitecturedemo.application\\users\\authenticateuser\\authenticateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DDA8B0-99B7-1419-480E-B5D1D240E4E4}|JwtAuthCleanArchitectureDemo.Application\\JwtAuthCleanArchitectureDemo.Application.csproj|d:\\my projects\\demos\\jwtauthcleanarchitecturedemo\\jwtauthcleanarchitecturedemo.application\\users\\registeruser\\registerusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DDA8B0-99B7-1419-480E-B5D1D240E4E4}|JwtAuthCleanArchitectureDemo.Application\\JwtAuthCleanArchitectureDemo.Application.csproj|solutionrelative:jwtauthcleanarchitecturedemo.application\\users\\registeruser\\registerusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 220,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "JwtAuthCleanArchitectureDemo.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "JwtAuthCleanArchitectureDemo.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:29:29.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "JwtAuthCleanArchitectureDemo.WebApi\\Program.cs",
+              "ToolTip": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.WebApi\\Program.cs",
+              "RelativeToolTip": "JwtAuthCleanArchitectureDemo.WebApi\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:29:04.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "JwtAuthCleanArchitectureDemo.Infrastructure\\AppDbContext.cs",
+              "ToolTip": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "JwtAuthCleanArchitectureDemo.Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:26:03.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "JwtAuthCleanArchitectureDemo.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "ToolTip": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "JwtAuthCleanArchitectureDemo.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:25:09.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IJwtTokenGenerator.cs",
+              "DocumentMoniker": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Application\\Security\\IJwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "JwtAuthCleanArchitectureDemo.Application\\Security\\IJwtTokenGenerator.cs",
+              "ToolTip": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Application\\Security\\IJwtTokenGenerator.cs",
+              "RelativeToolTip": "JwtAuthCleanArchitectureDemo.Application\\Security\\IJwtTokenGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:24:46.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{797f5b3d-853a-4854-a9f2-c488bac2661b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterUserCommandHandler.cs",
+              "DocumentMoniker": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Application\\Users\\RegisterUser\\RegisterUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "JwtAuthCleanArchitectureDemo.Application\\Users\\RegisterUser\\RegisterUserCommandHandler.cs",
+              "ToolTip": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Application\\Users\\RegisterUser\\RegisterUserCommandHandler.cs",
+              "RelativeToolTip": "JwtAuthCleanArchitectureDemo.Application\\Users\\RegisterUser\\RegisterUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:20:23.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Infrastructure\\Security\\AuthService.cs",
+              "RelativeDocumentMoniker": "JwtAuthCleanArchitectureDemo.Infrastructure\\Security\\AuthService.cs",
+              "ToolTip": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Infrastructure\\Security\\AuthService.cs",
+              "RelativeToolTip": "JwtAuthCleanArchitectureDemo.Infrastructure\\Security\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:17:36.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthenticateUserCommandHandler.cs",
+              "DocumentMoniker": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Application\\Users\\AuthenticateUser\\AuthenticateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "JwtAuthCleanArchitectureDemo.Application\\Users\\AuthenticateUser\\AuthenticateUserCommandHandler.cs",
+              "ToolTip": "D:\\My Projects\\Demos\\JwtAuthCleanArchitectureDemo\\JwtAuthCleanArchitectureDemo.Application\\Users\\AuthenticateUser\\AuthenticateUserCommandHandler.cs",
+              "RelativeToolTip": "JwtAuthCleanArchitectureDemo.Application\\Users\\AuthenticateUser\\AuthenticateUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:16:49.015Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

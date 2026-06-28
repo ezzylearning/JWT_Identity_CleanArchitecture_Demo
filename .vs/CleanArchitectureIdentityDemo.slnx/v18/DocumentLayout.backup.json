@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|CleanArchitectureIdentityDemo.WebApi\\CleanArchitectureIdentityDemo.WebApi.csproj|d:\\youtube_channel\\youtube videos\\32_jwt_identity_clean_arch\\cleanarchitectureidentitydemo\\cleanarchitectureidentitydemo.webapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|CleanArchitectureIdentityDemo.WebApi\\CleanArchitectureIdentityDemo.WebApi.csproj|solutionrelative:cleanarchitectureidentitydemo.webapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|CleanArchitectureIdentityDemo.WebApi\\CleanArchitectureIdentityDemo.WebApi.csproj|d:\\youtube_channel\\youtube videos\\32_jwt_identity_clean_arch\\cleanarchitectureidentitydemo\\cleanarchitectureidentitydemo.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|CleanArchitectureIdentityDemo.WebApi\\CleanArchitectureIdentityDemo.WebApi.csproj|solutionrelative:cleanarchitectureidentitydemo.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D2BA3F0-7C34-8256-477A-BB989C1E8D12}|CleanArchitectureIdentityDemo.Application\\CleanArchitectureIdentityDemo.Application.csproj|d:\\youtube_channel\\youtube videos\\32_jwt_identity_clean_arch\\cleanarchitectureidentitydemo\\cleanarchitectureidentitydemo.application\\users\\authenticateuser\\authenticateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D2BA3F0-7C34-8256-477A-BB989C1E8D12}|CleanArchitectureIdentityDemo.Application\\CleanArchitectureIdentityDemo.Application.csproj|solutionrelative:cleanarchitectureidentitydemo.application\\users\\authenticateuser\\authenticateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D2BA3F0-7C34-8256-477A-BB989C1E8D12}|CleanArchitectureIdentityDemo.Application\\CleanArchitectureIdentityDemo.Application.csproj|d:\\youtube_channel\\youtube videos\\32_jwt_identity_clean_arch\\cleanarchitectureidentitydemo\\cleanarchitectureidentitydemo.application\\users\\registeruser\\registerusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D2BA3F0-7C34-8256-477A-BB989C1E8D12}|CleanArchitectureIdentityDemo.Application\\CleanArchitectureIdentityDemo.Application.csproj|solutionrelative:cleanarchitectureidentitydemo.application\\users\\registeruser\\registerusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72404AB6-44BC-C23F-CFA0-3C626579B187}|CleanArchitectureIdentityDemo.Infrastructure\\CleanArchitectureIdentityDemo.Infrastructure.csproj|d:\\youtube_channel\\youtube videos\\32_jwt_identity_clean_arch\\cleanarchitectureidentitydemo\\cleanarchitectureidentitydemo.infrastructure\\security\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72404AB6-44BC-C23F-CFA0-3C626579B187}|CleanArchitectureIdentityDemo.Infrastructure\\CleanArchitectureIdentityDemo.Infrastructure.csproj|solutionrelative:cleanarchitectureidentitydemo.infrastructure\\security\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72404AB6-44BC-C23F-CFA0-3C626579B187}|CleanArchitectureIdentityDemo.Infrastructure\\CleanArchitectureIdentityDemo.Infrastructure.csproj|d:\\youtube_channel\\youtube videos\\32_jwt_identity_clean_arch\\cleanarchitectureidentitydemo\\cleanarchitectureidentitydemo.infrastructure\\security\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72404AB6-44BC-C23F-CFA0-3C626579B187}|CleanArchitectureIdentityDemo.Infrastructure\\CleanArchitectureIdentityDemo.Infrastructure.csproj|solutionrelative:cleanarchitectureidentitydemo.infrastructure\\security\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72404AB6-44BC-C23F-CFA0-3C626579B187}|CleanArchitectureIdentityDemo.Infrastructure\\CleanArchitectureIdentityDemo.Infrastructure.csproj|d:\\youtube_channel\\youtube videos\\32_jwt_identity_clean_arch\\cleanarchitectureidentitydemo\\cleanarchitectureidentitydemo.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72404AB6-44BC-C23F-CFA0-3C626579B187}|CleanArchitectureIdentityDemo.Infrastructure\\CleanArchitectureIdentityDemo.Infrastructure.csproj|solutionrelative:cleanarchitectureidentitydemo.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|CleanArchitectureIdentityDemo.WebApi\\CleanArchitectureIdentityDemo.WebApi.csproj|d:\\youtube_channel\\youtube videos\\32_jwt_identity_clean_arch\\cleanarchitectureidentitydemo\\cleanarchitectureidentitydemo.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|CleanArchitectureIdentityDemo.WebApi\\CleanArchitectureIdentityDemo.WebApi.csproj|solutionrelative:cleanarchitectureidentitydemo.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|CleanArchitectureIdentityDemo.WebApi\\CleanArchitectureIdentityDemo.WebApi.csproj|d:\\youtube_channel\\youtube videos\\32_jwt_identity_clean_arch\\cleanarchitectureidentitydemo\\cleanarchitectureidentitydemo.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E624F50B-774C-4394-9B30-2222E2DB5081}|CleanArchitectureIdentityDemo.WebApi\\CleanArchitectureIdentityDemo.WebApi.csproj|solutionrelative:cleanarchitectureidentitydemo.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 220,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{797f5b3d-853a-4854-a9f2-c488bac2661b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.WebApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureIdentityDemo.WebApi\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.WebApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "CleanArchitectureIdentityDemo.WebApi\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:56:25.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthenticateUserCommandHandler.cs",
+              "DocumentMoniker": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Application\\Users\\AuthenticateUser\\AuthenticateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureIdentityDemo.Application\\Users\\AuthenticateUser\\AuthenticateUserCommandHandler.cs",
+              "ToolTip": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Application\\Users\\AuthenticateUser\\AuthenticateUserCommandHandler.cs",
+              "RelativeToolTip": "CleanArchitectureIdentityDemo.Application\\Users\\AuthenticateUser\\AuthenticateUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:52:15.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterUserCommandHandler.cs",
+              "DocumentMoniker": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Application\\Users\\RegisterUser\\RegisterUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureIdentityDemo.Application\\Users\\RegisterUser\\RegisterUserCommandHandler.cs",
+              "ToolTip": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Application\\Users\\RegisterUser\\RegisterUserCommandHandler.cs",
+              "RelativeToolTip": "CleanArchitectureIdentityDemo.Application\\Users\\RegisterUser\\RegisterUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:45:04.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.WebApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureIdentityDemo.WebApi\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.WebApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CleanArchitectureIdentityDemo.WebApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:09:05.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Infrastructure\\Security\\AuthService.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureIdentityDemo.Infrastructure\\Security\\AuthService.cs",
+              "ToolTip": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Infrastructure\\Security\\AuthService.cs",
+              "RelativeToolTip": "CleanArchitectureIdentityDemo.Infrastructure\\Security\\AuthService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwC8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:45:31.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureIdentityDemo.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "ToolTip": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "CleanArchitectureIdentityDemo.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:23:51.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "CleanArchitectureIdentityDemo.WebApi\\appsettings.json",
+              "ToolTip": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.WebApi\\appsettings.json",
+              "RelativeToolTip": "CleanArchitectureIdentityDemo.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-26T07:07:24.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureIdentityDemo.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "CleanArchitectureIdentityDemo.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:52:49.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureIdentityDemo.WebApi\\Program.cs",
+              "ToolTip": "D:\\YouTube_Channel\\YouTube Videos\\32_JWT_Identity_Clean_Arch\\CleanArchitectureIdentityDemo\\CleanArchitectureIdentityDemo.WebApi\\Program.cs",
+              "RelativeToolTip": "CleanArchitectureIdentityDemo.WebApi\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:49:49.122Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
